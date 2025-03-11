@@ -1,4 +1,4 @@
-# **_Sidebar**
+# **EO AgriTool project**
 
 ## **Documentation Overview**
 - [Introduction](#)
