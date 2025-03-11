@@ -1,7 +1,7 @@
 # Purpose and Goals
 
 ## Purpose
-The EO repository is dedicated to creating a robust and adaptable Earth Observation API. Its primary focus is on enabling seamless Metadata search (STAC), Raster data handling, and Feature/Vector services. By leveraging cutting-edge technologies, the platform provides a comprehensive set of tools tailored to address diverse Earth observation challenges.
+The EO AgriTool is dedicated to creating a robust and adaptable Earth Observation API. Its primary focus is on enabling seamless Metadata search (STAC), Raster data handling, and Feature/Vector services. By leveraging cutting-edge technologies, the platform provides a comprehensive set of tools tailored to address diverse Earth observation challenges.
 
 ## Goals
 - **Comprehensive Functionality**: Delivering an all-encompassing suite of services, including metadata searches, raster tiles visualization, and vector data handling, to cater to a variety of Earth observation needs.
