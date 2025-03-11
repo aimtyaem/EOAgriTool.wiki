@@ -1,5 +1,5 @@
 ---
-# EOAgriTool Wiki Footer
+# EOAgriTool Wiki 
 
 Thank you for exploring the EOAgriTool Wiki! 🚜🌍  
 We hope this platform empowers you to make informed, sustainable agricultural decisions and contribute to a greener future.  
