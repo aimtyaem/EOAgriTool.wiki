@@ -10,4 +10,4 @@ The EO repository is dedicated to creating a robust and adaptable Earth Observat
 - **User-Friendly Setup**: Simplifying local installation and deployment with clear, straightforward instructions for users of all expertise levels.
 - **Open Collaboration**: Maintaining an open-source foundation to foster community contributions and allow for continuous improvement under a permissive license.
 
-For additional details, visit the [EO AgriTool repository] (https://aimtyaem.github.io/EOAgriTool/dashboard.html).
+For additional details, visit the [EO AgriTool repository](https://aimtyaem.github.io/EOAgriTool/dashboard.html).
