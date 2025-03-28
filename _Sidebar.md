@@ -37,7 +37,7 @@
 ## **Additional Resources**
 - [EOAgriTool Blog](#)
 - [Data Sources and Updates](#)
-- [Research Publications](#)
+- [Research Publications](https://www.wikipedia.org/wiki/Draft:Earth_Observation_in_place_and_space)
 
 ## **Stay Updated**
 - [Follow Us on X](https://x.com/aimt)
